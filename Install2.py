@@ -1,0 +1,1 @@
+print("Bonjour GMQ580") 
